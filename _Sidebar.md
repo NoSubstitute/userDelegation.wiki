@@ -1,6 +1,6 @@
 Please, read the documentation
 - [Preparation](https://github.com/NoSubstitute/userDelegation/wiki/0.-Preparation)<br>
- [1. Add library](https://github.com/NoSubstitute/userDelegation/wiki/1.-Add-library)<br>
+ [1. Add library and Gmail service](https://github.com/NoSubstitute/userDelegation/wiki/1.-Add-library-and-Gmail-service)<br>
  [2. Create project](https://github.com/NoSubstitute/userDelegation/wiki/2.-Create-project)<br>
  [3. Enable Gmail API](https://github.com/NoSubstitute/userDelegation/wiki/3.-Enable-Gmail-API)<br>
  [4. Create Oauth credentials](https://github.com/NoSubstitute/userDelegation/wiki/4.-Create-Oauth-credentials)<br>
