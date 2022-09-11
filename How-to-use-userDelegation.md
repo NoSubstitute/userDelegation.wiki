@@ -1,7 +1,5 @@
 # Pull info from the Sheet, and Add, Delete or List delegates
 
-[Copy template](https://docs.google.com/spreadsheets/d/1DQM3g39_C1y1cKvd7E7NtjBtJu_qFgai8X1GYlU3o6Q/copy) to get Sheet with Google Apps Script, then go to [Preparation](https://github.com/NoSubstitute/userDelegation/wiki/0.-Preparation). When you're done, come back here.
-
 Use the _userDelegation_ script menu to _list_, _add_ and _delete delegates_.
 
 Add inbox accounts to list delegates for in column A of sheet _Manage_.<br>
