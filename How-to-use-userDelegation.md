@@ -2,6 +2,8 @@
 
 Use the _userDelegation_ script menu to _list_, _add_ and _delete delegates_.
 
+You may need to [run the script once](https://github.com/NoSubstitute/userDelegation/wiki/8.-Run-the-script) before you can actually use the features.
+
 Add inbox accounts to list delegates for in column A of sheet _Manage_.<br>
 Add a user to column C to which you wish to _Add_ the inbox in column A of sheet _Manage_.<br>
 Add a user to column D which you wish to _Delete_ from the inbox in column A of sheet _Manage_.
