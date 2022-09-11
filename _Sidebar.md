@@ -5,6 +5,6 @@ Please, read the documentation
  [3. Enable Gmail API](https://github.com/NoSubstitute/userDelegation/wiki/3.-Enable-Gmail-API)<br>
  [4. Create Oauth credentials](https://github.com/NoSubstitute/userDelegation/wiki/4.-Create-Oauth-credentials)<br>
  [5. Assign project to your script](https://github.com/NoSubstitute/userDelegation/wiki/5.-Assign-project-to-your-script)<br>
- [6. Set script to use JSON keys](https://github.com/NoSubstitute/userDelegation/wiki/6.-Set-script-to-use-JSON-keys)
+ [6. Set script to use Service Account JSON keys](https://github.com/NoSubstitute/userDelegation/wiki/6.-Set-script-to-use-service-account-JSON-keys)
 
 - [Change log](https://github.com/NoSubstitute/userDelegation/wiki/Change-log)
