@@ -9,4 +9,6 @@ Please, read the documentation
  [7. Authorise the service account domain wide](https://github.com/NoSubstitute/userDelegation/wiki/7.-Authorise-the-service-account-domain-wide)<br>
  [8. Run the script for the first time](https://github.com/NoSubstitute/userDelegation/wiki/8.-Run-the-script)
 
+- [How to use userDelegation](https://github.com/NoSubstitute/userDelegation/wiki/How-to-use-userDelegation)
+
 - [Change log](https://github.com/NoSubstitute/userDelegation/wiki/Change-log)
